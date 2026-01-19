@@ -27,7 +27,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: santospardos/sanvalero:flaskapp
+          tags: fdr9991/sanvalero:flaskapp
           
       - name: deploying
         uses: appleboy/ssh-action@v0.1.8
